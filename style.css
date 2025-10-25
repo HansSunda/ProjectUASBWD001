@@ -1,0 +1,190 @@
+/* ========== GLOBAL STYLE ========== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fdf8f5;
+  color: #3e2b23;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+h1, h2, h3, h4 {
+  color: #6e3d24;
+  font-weight: 700;
+}
+
+/* ========== NAVBAR ========== */
+/* ========== NAVBAR (versi ramping) ========== */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 8px 20px; /* lebih kecil dari py-3 */
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: #6e3d24 !important;
+  display: flex;
+  align-items: center;
+  font-size: 1rem; /* sedikit lebih kecil */
+  line-height: 1.1;
+}
+
+.navbar-brand img {
+  margin-right: 8px;
+  width: 40px; /* diperkecil dari 50px */
+}
+
+.nav-link {
+  font-weight: 500;
+  margin: 0 6px;
+  color: #3e2b23 !important;
+  font-size: 0.95rem; /* sedikit lebih kecil */
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #b1502e !important;
+  font-weight: 600;
+}
+
+
+/* ========== BUTTONS ========== */
+.btn-brown {
+  background-color: #b1502e;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-brown:hover {
+  background-color: #8f3c22;
+  transform: scale(1.05);
+}
+
+/* ========== SECTION: MENU ========== */
+.section-title {
+  text-align: center;
+  margin-top: 100px;
+  margin-bottom: 30px;
+  color: #6e3d24;
+  font-weight: 700;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background-color: #b1502e;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Card Style */
+.menu-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+  text-align: center;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.menu-card-body {
+  padding: 15px;
+}
+
+.menu-card h5 {
+  color: #6e3d24;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.menu-card p {
+  color: #b1502e;
+  font-weight: 500;
+  margin-bottom: 0;
+}
+
+ /* Tambahan styling khusus checkout */
+    .checkout-section {
+      padding-top: 120px;
+      padding-bottom: 80px;
+      background-color: #f5f2f1;
+    }
+    .menu-card {
+      border-radius: 15px;
+      background-color: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.2s;
+    }
+    .menu-card:hover {
+      transform: translateY(-3px);
+    }
+    .menu-img {
+      background-color: #d9c3b0;
+      height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6e3d24;
+      font-weight: 600;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+      font-size: 1.1rem;
+    }
+    .btn-qty {
+      background-color: #b1502e;
+      color: white;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      line-height: 1;
+    }
+    .btn-qty:hover {
+      background-color: #8f3c22;
+    }
+    .total-section {
+      margin-top: 40px;
+      font-size: 1.3rem;
+      font-weight: 600;
+      text-align: right;
+      color: #6e3d24;
+    }
+
+/* ========== FOOTER ========== */
+footer {
+  text-align: center;
+  padding: 25px 0;
+  color: #6e3d24;
+  font-size: 0.9rem;
+  background-color: transparent;
+  margin-top: 60px;
+}
+
